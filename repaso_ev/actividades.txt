@@ -1,0 +1,24 @@
+    a) ¿Cuáles son las tres áreas locales de Git? Explicá brevemente qué función cumple cada una.
+        
+    Working Directory
+	es la carpeta donde creás, modificás y eliminás archivos
+
+    Staging Area
+	es una zona intermedia donde se colocan los cambios que querés incluir en el próximo commit
+
+    Local Repository
+	es la carpeta donde quedan los archivos preparados para subir
+     
+    b) Después de realizar un commit, editaste nuevamente el archivo. Si ejecutás git status, ¿en qué estado aparece el archivo? ¿Por qué?
+
+	aparece como modificado ya que fue modificado a traves del commit
+
+    c) Explicá con tus palabras la diferencia entre un archivo untracked, modified y staged
+	
+	untracked es que el archivo no esta identificado
+	untracked es que el archivo esta modificado pero no esta pusheado
+	staged es que el archivo esta en la staging area
+
+    d) ¿Qué comando permite pasar un archivo desde el working directory a la staging area?
+
+	git add
